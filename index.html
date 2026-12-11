@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Маркетинг для MySpace Real Estate — nikel digital studio</title>
+<title>Маркетинг для Myspace Real Estate — nikel digital studio</title>
 <style>
 @font-face{
   font-family:'Host Grotesk';
@@ -192,7 +192,7 @@ table.pricing td.comment{ color:var(--muted); font-size:13.5px; }
 .compare-table thead th{ background:var(--paper-raised); font-size:10.5px; font-weight:600; font-variation-settings:'wght' 600; letter-spacing:.07em; text-transform:uppercase; color:var(--muted); }
 .compare-table thead th:first-child{ color:var(--ink); }
 .compare-table tbody td{ color:var(--ink); line-height:1.55; }
-.compare-table tbody td:first-child{ font-weight:600; font-variation-settings:'wght' 600; background:var(--paper-raised); white-space:normal; }
+.compare-table tbody td:first-child{ font-weight:600; font-variation-settings:'wght' 600; background:var(--paper-raised); white-space:nowrap; }
 
 /* ── STAT GRID ── */
 .stat-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:28px; margin-bottom:28px; max-width:880px; }
@@ -201,11 +201,11 @@ table.pricing td.comment{ color:var(--muted); font-size:13.5px; }
 .stat-label{ font-size:13px; color:var(--muted); line-height:1.5; }
 
 /* ── CASE GRID ── */
-.case-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin-top:24px; margin-bottom:24px; max-width:880px; }
+.case-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:24px; margin-bottom:24px; max-width:880px; }
 .case-card{ background:var(--paper-raised); border-radius:16px; padding:26px; display:flex; flex-direction:column; }
 .case-card h4{ font-size:15px; font-weight:600; font-variation-settings:'wght' 600; margin-bottom:8px; letter-spacing:-0.1px; }
 .case-card p{ font-size:13px; color:var(--muted); line-height:1.65; margin-bottom:18px; flex:1; }
-.case-card .btn{ align-self:flex-start; white-space:nowrap; }
+.case-card .btn{ align-self:flex-start; }
 .pkg-card h4{ font-size:14px; font-weight:600; font-variation-settings:'wght' 600; margin-bottom:4px; letter-spacing:-0.1px; }
 .pkg-price{ font-size:28px; font-weight:600; font-variation-settings:'wght' 600; margin:8px 0 12px; letter-spacing:-0.03em; font-variant-numeric:tabular-nums; }
 .pkg-card p{ font-size:13px; color:var(--muted); line-height:1.65; letter-spacing:-0.1px; }
@@ -247,33 +247,6 @@ table.pricing td.comment{ color:var(--muted); font-size:13.5px; }
   .cover-top{ margin-bottom:64px; }
 }
 @media (prefers-reduced-motion: reduce){ *{ transition:none !important; } }
-
-/* ── LINK HOVER STATES (every <a> must have one) ── */
-a{ transition: color .15s ease, border-color .15s ease; }
-a:not(.btn):hover{ color:var(--muted); }
-.includes li a, .callout p a, .pkg-card p a, .terms-block li a, .terms-block p a,
-.case-card p a, .compare-table a, .approach-list a, .cover a:not(.btn){
-  color:var(--ink); border-bottom:1px solid var(--line);
-}
-.includes li a:hover, .callout p a:hover, .pkg-card p a:hover, .terms-block li a:hover,
-.terms-block p a:hover, .case-card p a:hover, .compare-table a:hover,
-.approach-list a:hover, .cover a:not(.btn):hover{
-  color:var(--muted); border-color:var(--ink);
-}
-.page-footer a:not(.btn){ color:rgba(244,244,240,0.8); border-bottom:1px solid rgba(244,244,240,0.22); }
-.page-footer a:not(.btn):hover{ color:#f4f4f0; border-color:#f4f4f0; }
-
-/* ── COMPARISON TABLE — stacked on mobile (same scheme as table.pricing) ── */
-@media (max-width:640px){
-  .compare-table{ min-width:0; border:none; font-size:14px; }
-  .compare-table, .compare-table tbody, .compare-table tr{ display:block; width:100%; }
-  .compare-table thead{ display:none; }
-  .compare-table tr{ padding:14px 0; border:none; border-bottom:1px solid var(--line); }
-  .compare-table tbody tr:last-child{ border-bottom:1.5px solid var(--line); }
-  .compare-table tbody td{ display:block; padding:2px 0; border:none; }
-  .compare-table tbody td:first-child{ background:transparent; font-size:15px; margin-bottom:4px; }
-  .compare-table tbody td:last-child{ font-size:17px; font-weight:600; font-variation-settings:'wght' 600; color:var(--ink); }
-}
 </style>
 </head>
 <body>
@@ -282,13 +255,13 @@ a:not(.btn):hover{ color:var(--muted); }
   <div class="topbar-inner">
     <div class="topbar-word">
       <svg class="mark" viewBox="0 0 773 291"><path d="M0 286.23V121.648V89.0492H43.7295V120.455C50.3552 109.324 59.3661 100.578 70.7623 94.2172C82.1585 87.5915 95.1448 84.2787 109.721 84.2787C133.839 84.2787 152.656 91.832 166.172 106.939C179.689 121.78 186.447 143.91 186.447 173.328V286.23H142.717V177.701C142.717 159.149 138.874 145.235 131.189 135.959C123.768 126.418 112.372 121.648 97 121.648C81.6284 121.648 68.9071 127.081 58.8361 137.947C48.765 148.813 43.7295 164.317 43.7295 184.459V286.23H0Z"/><path d="M226.732 286.23V157.426V130V128.5V89.0492H270.461V128.5V157.426V159V286.23H226.732ZM226.732 89.0492V41.7418H273.244V42.5369C273.244 68.2249 252.42 89.0492 226.732 89.0492Z"/><path d="M349.935 225.008L332.841 194.398L433.419 89.0492H485.497L349.935 225.008ZM309.784 286.23V0H353.513V286.23H309.784ZM443.755 286.23L365.042 184.459L392.075 157.426L497.821 286.23H443.755Z"/><path d="M598.057 291C578.445 291 561.086 286.76 545.979 278.279C531.138 269.533 519.344 257.474 510.598 242.102C502.117 226.731 497.877 208.842 497.877 188.434C497.877 168.027 502.117 150.005 510.598 134.369C519.079 118.467 530.872 106.143 545.979 97.3975C561.086 88.6516 578.577 84.2787 598.454 84.2787C617.801 84.2787 634.631 88.5191 648.942 97C663.519 105.481 674.782 116.877 682.733 131.189C690.684 145.5 694.659 161.534 694.659 179.291C694.659 181.941 694.659 184.857 694.659 188.037C694.659 190.952 694.394 194.265 693.864 197.975H530.077V168.557H650.93C650.135 153.716 644.702 141.922 634.631 133.176C624.825 124.43 612.766 120.057 598.454 120.057C588.118 120.057 578.577 122.443 569.831 127.213C561.086 131.719 554.062 138.477 548.762 147.488C543.461 156.234 540.811 167.497 540.811 181.279V192.41C540.811 205.661 543.461 217.057 548.762 226.598C554.062 235.874 560.953 242.898 569.434 247.668C578.18 252.439 587.721 254.824 598.057 254.824C609.718 254.824 619.524 252.173 627.475 246.873C635.426 241.572 641.256 234.417 644.967 225.406H689.094C685.648 237.862 679.685 249.126 671.204 259.197C662.989 269.003 652.653 276.821 640.196 282.652C628.005 288.217 613.959 291 598.057 291Z"/><path d="M728.705 286.23V0H772.435V286.23H728.705Z"/></svg>
-      <span>/</span>MySpace Real Estate
+      <span>/</span>Myspace Real Estate
     </div>
     <div class="topbar-actions">
       <a href="https://nikelstudio.com/" target="_blank" class="btn secondary no-arrow">
         Перейти на&nbsp;сайт
       </a>
-      <a href="https://wa.me/380933624193" target="_blank" rel="noopener" class="btn">
+      <a href="https://t.me/nnikollaenko" target="_blank" class="btn">
         Начать сотрудничество
         <span class="arrow-badge"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></span>
       </a>
@@ -300,7 +273,7 @@ a:not(.btn):hover{ color:var(--muted); }
   <a href="https://nikelstudio.com/" target="_blank" class="btn secondary no-arrow">
     Перейти на&nbsp;сайт
   </a>
-  <a href="https://wa.me/380933624193" target="_blank" rel="noopener" class="btn">
+  <a href="https://t.me/nnikollaenko" target="_blank" class="btn">
     Начать сотрудничество
     <span class="arrow-badge"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></span>
   </a>
@@ -314,11 +287,11 @@ a:not(.btn):hover{ color:var(--muted); }
       <div class="cover-word">nìkel digital studio</div>
       <span class="tag-pill">Коммерческое предложение</span>
     </div>
-    <h1>Маркетинг для&nbsp;MySpace<br>Real Estate</h1>
-    <p class="cover-sub">Первый шаг — аудит рекламного кабинета и&nbsp;рекламной стратегии. Остальное в&nbsp;документе — лендинг под&nbsp;объект, ведение Instagram и&nbsp;Facebook и&nbsp;продакшн — берётся отдельно и&nbsp;по&nbsp;необходимости.</p>
+    <h1>Маркетинг для&nbsp;Myspace<br>Real Estate</h1>
+    <p class="cover-sub">Полное меню услуг продвижения — от&nbsp;ведения соцсетей до&nbsp;таргета, инфлюенс- и&nbsp;партнёрского маркетинга — с&nbsp;приоритетом на&nbsp;продажу вилл проекта Melrose.</p>
     <div class="cover-meta">
-      <div class="cm-item"><span class="cm-label">Для</span><span class="cm-value">MySpace Real Estate</span></div>
-      <div class="cm-item"><span class="cm-label">Дата</span><span class="cm-value">11 декабря 2026</span></div>
+      <div class="cm-item"><span class="cm-label">Для</span><span class="cm-value">Myspace Real Estate</span></div>
+      <div class="cm-item"><span class="cm-label">Дата</span><span class="cm-value">2 ноября 2026</span></div>
       <div class="cm-item"><span class="cm-label">Подготовила</span><span class="cm-value">Elizaveta Nikolaenko</span></div>
       <div class="cm-item"><span class="cm-label">Студия</span><span class="cm-value">nikel digital studio</span></div>
     </div>
@@ -329,15 +302,19 @@ a:not(.btn):hover{ color:var(--muted); }
 
   <section class="intro">
     <p class="salut">Добрый день!</p>
-    <p>Начать предлагаем с&nbsp;одного шага — аудита рекламного кабинета и&nbsp;рекламной стратегии. Он&nbsp;покажет, что&nbsp;происходит с&nbsp;рекламой сейчас, и&nbsp;по&nbsp;его&nbsp;итогам мы&nbsp;назовём конкретную стоимость ведения рекламы под&nbsp;вашу задачу.</p>
-    <p>Всё остальное в&nbsp;документе — то, чем&nbsp;мы можем быть полезны дальше: лендинг под&nbsp;объект, ведение Instagram и&nbsp;Facebook, продакшн без&nbsp;ведения. Брать всё сразу не&nbsp;нужно — каждая услуга работает самостоятельно.</p>
+    <p>Ниже — меню услуг продвижения: что&nbsp;входит в&nbsp;каждую, как&nbsp;это работает и&nbsp;сколько стоит. Можно собрать пакет под&nbsp;текущую задачу или&nbsp;взять полный пакет сразу.</p>
     <ul class="approach-list">
       <li><span class="approach-num">01</span><span class="t">Контекст</span></li>
-      <li><span class="approach-num">02</span><span class="t">Аудит рекламного кабинета и&nbsp;рекламной стратегии</span></li>
-      <li><span class="approach-num">03</span><span class="t">Лендинг под&nbsp;объект</span></li>
-      <li><span class="approach-num">04</span><span class="t">Ведение Instagram и&nbsp;Facebook</span></li>
-      <li><span class="approach-num">05</span><span class="t">Кейсы студии</span></li>
-      <li><span class="approach-num">06</span><span class="t">Стоимость</span></li>
+      <li><span class="approach-num">02</span><span class="t">Месяц 1 — измеримый результат</span></li>
+      <li><span class="approach-num">03</span><span class="t">Ведение Instagram и&nbsp;Facebook</span></li>
+      <li><span class="approach-num">04</span><span class="t">Видео-продакшн</span></li>
+      <li><span class="approach-num">05</span><span class="t">Таргетированная реклама</span></li>
+      <li><span class="approach-num">06</span><span class="t">Ведение Telegram-канала</span></li>
+      <li><span class="approach-num">07</span><span class="t">Инфлюенс-маркетинг</span></li>
+      <li><span class="approach-num">08</span><span class="t">Партнёрский маркетинг</span></li>
+      <li><span class="approach-num">09</span><span class="t">Дополнительные инструменты</span></li>
+      <li><span class="approach-num">10</span><span class="t">Комплексный маркетинг</span></li>
+      <li><span class="approach-num">11</span><span class="t">Стоимость</span></li>
     </ul>
     <div class="parties">
       <div class="party">
@@ -350,7 +327,7 @@ a:not(.btn):hover{ color:var(--muted); }
       </div>
       <div class="party">
         <div class="party-label">Заказчик</div>
-        <div class="party-name">MySpace Real Estate</div>
+        <div class="party-name">Myspace Real Estate</div>
         <p>Агентство недвижимости и&nbsp;девелопер, Кипр<br>Приоритетный проект — Melrose</p>
       </div>
     </div>
@@ -362,217 +339,281 @@ a:not(.btn):hover{ color:var(--muted); }
       <h2 class="section-title">Текущая задача</h2>
     </div>
     <div class="section-body">
-      <p>MySpace Real Estate объединяет агентство недвижимости, которое продаёт объекты на&nbsp;Кипре, и&nbsp;девелопера, который строит виллы. Сейчас приоритет — продать оставшиеся виллы проекта Melrose: акция с&nbsp;НДС 5% действует с&nbsp;Нового года.</p>
-      <p>При&nbsp;этом компания открыта и&nbsp;к&nbsp;другим предложениям по&nbsp;продвижению. Формат старта — пробный месяц: хотят увидеть сильный результат, и&nbsp;при&nbsp;подтверждении готовы делегировать нам весь маркетинг.</p>
+      <p>Myspace Real Estate объединяет агентство недвижимости, которое продаёт объекты на&nbsp;Кипре, и&nbsp;девелопера, который строит виллы. Сейчас приоритет — продать оставшиеся виллы проекта Melrose: акция с&nbsp;НДС 5% действует с&nbsp;Нового года.</p>
+      <p>При этом компания открыта и&nbsp;к&nbsp;другим предложениям по&nbsp;продвижению. Формат старта — пробный месяц: хотят увидеть сильный результат, и&nbsp;при&nbsp;подтверждении готовы делегировать нам весь маркетинг.</p>
       <p>После встречи с&nbsp;основательницей мы&nbsp;начали аналитическую работу вместе с&nbsp;командой — проанализировали рынок и&nbsp;лучший подход, который можем предложить с&nbsp;целью максимального количества продаж, то&nbsp;есть привлечения наибольшего числа тёплых лидов на&nbsp;покупку вилл.</p>
     </div>
   </section>
+
+  <section class="section" id="s01b">
+    <div class="section-head">
+      <div class="section-num-row"><span class="n">02</span><span class="slash">/</span><span class="eyebrow">Рекомендация</span></div>
+      <h2 class="section-title">Месяц 1 — конкретный, измеримый результат</h2>
+    </div>
+    <div class="section-body">
+      <p>Чтобы быстро получить тёплых лидов на&nbsp;покупку вилл Melrose, на&nbsp;первый месяц рекомендуем именно эту связку — без&nbsp;лишнего, только то, что&nbsp;напрямую приводит заявки.</p>
+
+      <div class="pkg-grid pkg-grid-single">
+        <div class="pkg-card">
+          <h4>Пакет «Месяц 1»</h4>
+          <div class="pkg-price">€3 550<span style="font-size:14px;font-weight:500;color:var(--muted);">/мес</span></div>
+          <p>Инфлюенс-маркетинг + партнёрский маркетинг + таргетированная реклама.</p>
+        </div>
+      </div>
+
+      <div class="includes-label" style="margin-top:40px;">Из чего состоит пакет — полная детализация</div>
+      <div class="tab-switch">
+        <button data-tab="m1-influence" class="active">Инфлюенс-маркетинг</button>
+        <button data-tab="m1-pr">Партнёрский маркетинг</button>
+        <button data-tab="m1-target">Таргетированная реклама</button>
+      </div>
+
+      <div data-tab-panel="m1-influence" class="active">
+        <p style="margin-top:0;">Один из&nbsp;основных каналов для&nbsp;Melrose — выход на&nbsp;аудиторию, уже&nbsp;интересующуюся недвижимостью и&nbsp;инвестициями на&nbsp;Кипре.</p>
+        <div class="includes">
+          <div class="includes-label">Что входит</div>
+          <ul>
+            <li>Разработка стратегии influence-продвижения</li>
+            <li>Поиск и&nbsp;подбор релевантных инфлюенсеров и&nbsp;площадок</li>
+            <li>Анализ аудитории, статистики и&nbsp;стоимости размещений</li>
+            <li>Формирование медиаплана с&nbsp;прогнозируемыми охватами</li>
+            <li>Переговоры и&nbsp;согласование условий сотрудничества</li>
+            <li>Разработка рекламных подач и&nbsp;технических заданий</li>
+            <li>Организация и&nbsp;контроль публикаций</li>
+          </ul>
+        </div>
+        <div class="includes">
+          <div class="includes-label">Где размещаемся — костяк, возможны ещё&nbsp;гипотезы</div>
+          <ul>
+            <li><strong>Telegram-каналы о&nbsp;недвижимости и&nbsp;инвестициях</strong></li>
+            <li><strong>Бизнес-каналы и&nbsp;предпринимательские сообщества</strong></li>
+            <li><strong>Instagram-блогеры на&nbsp;Кипре</strong></li>
+            <li><strong>Эксперты по&nbsp;недвижимости и&nbsp;релокации</strong></li>
+            <li><strong>YouTube-каналы о&nbsp;зарубежной недвижимости</strong></li>
+            <li><strong>Премиальные lifestyle-блогеры</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <div data-tab-panel="m1-pr">
+        <p style="margin-top:0;">По сути — PR в&nbsp;контексте пакета: выстраиваем сеть партнёров, которые приводят Melrose потенциальных покупателей.</p>
+        <div class="includes">
+          <div class="includes-label">Основные направления работы</div>
+          <ul>
+            <li>Агентства премиальной недвижимости и&nbsp;частные брокеры</li>
+            <li>Релокационные агентства</li>
+            <li>Юридические и&nbsp;налоговые компании</li>
+            <li>Бизнес-клубы и&nbsp;предпринимательские сообщества</li>
+            <li>Премиальные консьерж-сервисы</li>
+            <li>Family offices и&nbsp;компании по&nbsp;управлению частным капиталом</li>
+            <li>Партнёрства с&nbsp;премиальными брендами на&nbsp;Кипре</li>
+            <li>Реферальная программа для&nbsp;текущих собственников недвижимости Vidi Group</li>
+          </ul>
+        </div>
+        <div class="includes">
+          <div class="includes-label">Что входит в&nbsp;нашу работу</div>
+          <ul>
+            <li>Разработка стратегии партнёрского продвижения Melrose</li>
+            <li>Поиск и&nbsp;формирование базы потенциальных партнёров</li>
+            <li>Разработка индивидуальных предложений о&nbsp;сотрудничестве для&nbsp;разных категорий партнёров</li>
+            <li>Подготовка презентационных и&nbsp;коммуникационных материалов на&nbsp;основе информации девелопера</li>
+            <li>Проведение персональных рассылок</li>
+            <li>Организация встреч между заинтересованными партнёрами и&nbsp;представителями Vidi Group</li>
+            <li>Согласование и&nbsp;запуск совместных маркетинговых активностей</li>
+            <li>Сопровождение партнёрских коммуникаций и&nbsp;контроль договорённостей</li>
+            <li>Аналитика — количество контактов, переговоров, привлечённых партнёров и&nbsp;переданных потенциальных покупателей</li>
+          </ul>
+        </div>
+        <div class="callout">
+          <span class="dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
+          <p><strong>Приоритет на&nbsp;первый месяц</strong> — брокерская партнёрская сеть, юридические/релокационные/консалтинговые компании, бизнес-клубы и&nbsp;премиальные сообщества. Ожидаемый результат — сформированная база партнёров, первые переговоры и&nbsp;запущенные механики передачи покупателей в&nbsp;отдел продаж Melrose.</p>
+        </div>
+      </div>
+
+      <div data-tab-panel="m1-target">
+        <p style="margin-top:0;">Таргет под&nbsp;ключ на&nbsp;продажу вилл Melrose — приводит тёплый трафик напрямую на&nbsp;отдел продаж.</p>
+        <div class="includes">
+          <div class="includes-label">«Под ключ» — что&nbsp;входит</div>
+          <ul>
+            <li>Неограниченное количество статичных креативов (дизайн)</li>
+            <li>Монтаж разговорных видео по&nbsp;ТЗ таргетолога</li>
+            <li>Настройка и&nbsp;разработка — пиксель, аналитика</li>
+            <li>Размещение на&nbsp;сервере</li>
+          </ul>
+        </div>
+
+        <div class="includes-label" style="margin-top:32px;">Лендинг — когда он&nbsp;нужен</div>
+        <p>По умолчанию работаем без&nbsp;отдельного лендинга — используем Lead-формы Meta или&nbsp;квиз, их&nbsp;настройка уже&nbsp;входит в&nbsp;стоимость таргета и&nbsp;отдельно не&nbsp;оплачивается. Но&nbsp;для сферы недвижимости отдельный лендинг часто работает эффективнее, и&nbsp;мы&nbsp;нередко прибегаем именно к&nbsp;этому формату — в&nbsp;таком случае разработка лендинга оплачивается отдельно.</p>
+
+        <div class="includes">
+          <div class="includes-label">Разработка лендинга — что&nbsp;входит</div>
+          <ul>
+            <li>Дизайн</li>
+            <li>Развёртывание на&nbsp;сервере</li>
+            <li>Подключение аналитики</li>
+            <li>Мониторинг результатов</li>
+          </ul>
+        </div>
+
+        <div class="callout">
+          <span class="dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
+          <p>Лендинг размещается на&nbsp;сервере клиента и&nbsp;полностью принадлежит клиенту — использовать его&nbsp;дальше можно как&nbsp;угодно. Сервер и&nbsp;домен — отдельно от&nbsp;стоимости лендинга. Если у&nbsp;бизнеса уже&nbsp;есть сервер и&nbsp;домен, используем их — нужны только доступы. Если нет, поможем развернуть: сервер ориентировочно около&nbsp;€10/мес (может быть дешевле) — подписка оплачивается напрямую сервису (Hostinger), не&nbsp;нам; домен — тоже отдельно, стоимость зависит от&nbsp;выбранного имени.</p>
+        </div>
+
+        <div class="callout">
+          <span class="dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
+          <p><strong>Что не&nbsp;входит</strong> — интеграция заявок с&nbsp;CRM клиента: руками мы&nbsp;её&nbsp;не&nbsp;настраиваем, но&nbsp;готовы работать в&nbsp;связке со&nbsp;специалистом по&nbsp;CRM клиента для&nbsp;полной интеграции. По&nbsp;умолчанию заявки приходят в&nbsp;Telegram-каналы или&nbsp;Google-таблицы — в&nbsp;зависимости от&nbsp;выбранной стратегии таргета. С&nbsp;инструментов Meta (Lead-формы) — только в&nbsp;Google-таблицы. С&nbsp;квиза — в&nbsp;Telegram-каналы.</p>
+        </div>
+      </div>
+
+      <div class="callout">
+        <span class="dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
+        <p>Работа стартует через&nbsp;2 недели после&nbsp;оплаты — это подготовительная аналитическая работа: изучаем рынок, анализируем аудиторию. В&nbsp;отличие от&nbsp;пакета SMM + таргет, здесь эти&nbsp;2&nbsp;недели оплачиваемые, не&nbsp;бесплатные. Именно в&nbsp;течение этого времени готовятся и&nbsp;передаются первые предложения по&nbsp;интеграциям — не&nbsp;стоит рассчитывать, что&nbsp;сегодня пришла оплата, а&nbsp;завтра уже&nbsp;готовы предложения по&nbsp;размещениям: на&nbsp;эту подготовку нужно закладывать время.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="s02">
     <div class="section-head">
-      <div class="section-num-row"><span class="n">02</span><span class="slash">/</span><span class="eyebrow">Аудит</span></div>
-      <h2 class="section-title">Аудит рекламного кабинета и&nbsp;рекламной стратегии</h2>
-    </div>
-    <div class="section-body">
-      <p>Комплексный анализ текущего состояния рекламы, рекламного кабинета и&nbsp;стратегии продвижения бизнеса. Цель аудита — выявить слабые места, найти точки роста и&nbsp;определить, как&nbsp;сделать рекламные кампании эффективнее и&nbsp;рациональнее использовать рекламный бюджет.</p>
-
-      <div class="includes">
-        <div class="includes-label">Что&nbsp;входит</div>
-        <ul>
-          <li><strong>Рекламный кабинет Meta&nbsp;Ads</strong> — структура аккаунта, настройки, кампании, группы объявлений и&nbsp;результаты рекламных активностей</li>
-          <li><strong>Рекламная стратегия</strong> — оценка выбранной стратегии продвижения, логики запуска кампаний, поставленных целей и&nbsp;соответствия рекламных активностей задачам бизнеса</li>
-          <li><strong>Аудитории</strong> — настройки таргетинга, использование аудиторий, их&nbsp;релевантность и&nbsp;потенциал для&nbsp;масштабирования</li>
-          <li><strong>Креативы</strong> — визуальная составляющая, рекламные сообщения, офферы и&nbsp;их&nbsp;соответствие целевой аудитории</li>
-          <li><strong>Результаты и&nbsp;показатели</strong> — ключевые метрики, эффективность использования бюджета, стоимость целевых действий и&nbsp;причины недостаточной эффективности, если они есть</li>
-          <li><strong>Ошибки и&nbsp;точки роста</strong> — что&nbsp;мешает рекламе работать эффективнее, какие решения стоит пересмотреть и&nbsp;какие возможности сейчас не&nbsp;используются</li>
-          <li><strong>Рекомендации по&nbsp;дальнейшему продвижению</strong> — конкретные предложения по&nbsp;оптимизации кампаний, тестированию новых подходов и&nbsp;развитию стратегии</li>
-        </ul>
-      </div>
-
-      <div class="includes">
-        <div class="includes-label">Как&nbsp;проходит работа</div>
-        <ul>
-          <li><strong>1. Аудит — 2–3&nbsp;рабочих дня</strong> — бриф по&nbsp;бизнесу и&nbsp;целям мы&nbsp;уже&nbsp;собрали на&nbsp;встрече, поэтому после&nbsp;оплаты и&nbsp;доступа к&nbsp;рекламному кабинету сразу начинаем анализ: настройки, кампании, стратегия и&nbsp;результаты</li>
-          <li><strong>2. Онлайн-встреча — 60&nbsp;минут</strong> — индивидуальная консультация: презентуем результаты, разбираем найденные проблемы, отвечаем на&nbsp;вопросы и&nbsp;проходим по&nbsp;рекомендациям</li>
-          <li><strong>3. Итоговый конспект</strong> — после встречи присылаем структурированный документ с&nbsp;результатами, выводами и&nbsp;практическими рекомендациями: к&nbsp;нему можно возвращаться в&nbsp;дальнейшей работе</li>
-        </ul>
-      </div>
-
-      <div class="pkg-grid pkg-grid-single">
-        <div class="pkg-card">
-          <h4>Аудит рекламного кабинета и&nbsp;стратегии</h4>
-          <div class="pkg-price">€400<span style="font-size:14px;font-weight:500;color:var(--muted);margin-left:4px;">&nbsp;разово</span></div>
-          <p><strong>За&nbsp;один рекламный кабинет Meta&nbsp;Ads.</strong> Пакетом: аудит, онлайн-встреча на&nbsp;60&nbsp;минут и&nbsp;итоговый письменный конспект.</p>
-        </div>
-      </div>
-
-      <div class="callout">
-        <span class="dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
-        <p><strong>Результат</strong> — чёткое понимание текущего состояния рекламы, причин существующих проблем и&nbsp;конкретный план действий для&nbsp;повышения эффективности кампаний.</p>
-      </div>
-
-      <div class="callout">
-        <span class="dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
-        <p><strong>Что&nbsp;не&nbsp;входит</strong> — сами исправления и&nbsp;перезапуск кампаний: аудит — это документ и&nbsp;разбор, а&nbsp;не&nbsp;работы в&nbsp;кабинете. Конкретный процент снижения стоимости лида не&nbsp;обещаем. Цена указана за&nbsp;один рекламный кабинет Meta&nbsp;Ads: каждый дополнительный рекламный кабинет или&nbsp;второй бизнес — €400 за&nbsp;кабинет. Другие платформы (Google&nbsp;Ads, TikTok) — считаем отдельно. Доступы к&nbsp;рекламному кабинету предоставляет заказчик: без&nbsp;доступа аудит не&nbsp;начинается, а&nbsp;срок 2–3&nbsp;рабочих дня считается с&nbsp;момента, когда доступ получен.</p>
-      </div>
-
-      <div class="callout">
-        <span class="dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
-        <p><strong>Что&nbsp;дальше.</strong> По&nbsp;итогам аудита мы&nbsp;назовём конкретную стоимость ведения рекламы под&nbsp;вашу задачу. Пакет здесь, скорее всего, будет не&nbsp;стандартный, а&nbsp;усложнённый, и&nbsp;реальный объём работы станет понятен именно по&nbsp;результатам аудита — поэтому расчёт придёт вместе с&nbsp;итоговым конспектом, а&nbsp;не&nbsp;до&nbsp;него. Рекламный бюджет при&nbsp;любом варианте идёт отдельно от&nbsp;стоимости работы и&nbsp;оплачивается напрямую в&nbsp;рекламный кабинет; если бюджет растёт, стоимость работы пересматривается — вместе с&nbsp;бюджетом растёт число кампаний, креативов и&nbsp;аналитической работы.</p>
-      </div>
-    </div>
-  </section>
-  <section class="section" id="s03">
-    <div class="section-head">
-      <div class="section-num-row"><span class="n">03</span><span class="slash">/</span><span class="eyebrow">Лендинг</span></div>
-      <h2 class="section-title">Лендинг под&nbsp;объект</h2>
-    </div>
-    <div class="section-body">
-      <p>Отдельная страница под&nbsp;объект работает лучше, чем&nbsp;раздел на&nbsp;общем сайте: одна цель, один оффер, одна форма — посетителю нечем отвлечься и&nbsp;некуда уйти. Для&nbsp;недвижимости это рабочий формат, и&nbsp;мы&nbsp;нередко прибегаем именно к&nbsp;нему.</p>
-      <p>Эталон объёма — лендинги под&nbsp;объекты, которые мы&nbsp;сделали для&nbsp;девелопера Klimona Development: <a href="https://lp.klimona.life/penthouses" target="_blank">lp.klimona.life/penthouses</a>.</p>
-
-      <div class="includes">
-        <div class="includes-label">Что&nbsp;входит</div>
-        <ul>
-          <li><strong>Дизайн и&nbsp;вёрстка</strong> — до&nbsp;9 смысловых блоков</li>
-          <li><strong>Кастомный код, не&nbsp;конструктор</strong> — подписки на&nbsp;платформу нет, в&nbsp;разметке нет чужих скриптов, страница принадлежит вам целиком и&nbsp;переносится куда угодно</li>
-          <li><strong>Две языковые версии</strong> — EN&nbsp;+&nbsp;RU, переключатель в&nbsp;шапке</li>
-          <li><strong>Приём заявок</strong> — форма из&nbsp;5 полей и&nbsp;поп-ап связи</li>
-          <li><strong>Развёртывание на&nbsp;сервере</strong> и&nbsp;подключение аналитики</li>
-          <li><strong>Два захода правок</strong></li>
-          <li><strong>Мониторинг заявок и&nbsp;аналитики — 14&nbsp;дней после&nbsp;запуска</strong></li>
-          <li><strong>Срок — от&nbsp;3&nbsp;дней</strong></li>
-          <li><strong>Тексты и&nbsp;фото — от&nbsp;заказчика</strong>: работаем с&nbsp;вашими материалами</li>
-        </ul>
-      </div>
-
-      <div class="pkg-grid pkg-grid-single">
-        <div class="pkg-card">
-          <h4>Лендинг под&nbsp;ключ</h4>
-          <div class="pkg-price">от&nbsp;€250</div>
-          <p>За&nbsp;одну страницу, в&nbsp;границах объёма выше. Всё, что&nbsp;сверх этих границ, считаем отдельно и&nbsp;называем цену до&nbsp;старта. Несколько объектов — несколько лендингов, каждый считается отдельно.</p>
-        </div>
-      </div>
-
-      <div class="callout">
-        <span class="dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
-        <p><strong>Что&nbsp;не&nbsp;входит</strong> — галерея, видео, 3D-тур, калькулятор, интерактивные планировки, интерактивная карта, третий язык и&nbsp;интеграция с&nbsp;CRM. Всё это возможно сделать — считаем отдельно, сверх базового объёма.</p>
-      </div>
-
-      <div class="callout">
-        <span class="dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
-        <p>Лендинг размещается на&nbsp;сервере клиента и&nbsp;полностью принадлежит клиенту — использовать его&nbsp;дальше можно как&nbsp;угодно. Сервер и&nbsp;домен — отдельно от&nbsp;стоимости лендинга. Если у&nbsp;бизнеса уже&nbsp;есть сервер и&nbsp;домен, используем их — нужны только доступы. Если нет, поможем развернуть: сервер — от&nbsp;€10/мес, оплачивается напрямую сервису (Hostinger), не&nbsp;нам; домен — тоже отдельно, стоимость зависит от&nbsp;выбранного имени.</p>
-      </div>
-
-      <div class="callout">
-        <span class="dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
-        <p><strong>Куда приходят заявки.</strong> С&nbsp;формы лендинга — в&nbsp;Telegram-канал или&nbsp;в&nbsp;Google-таблицу, на&nbsp;выбор. Интеграцию с&nbsp;CRM руками мы&nbsp;не&nbsp;настраиваем, но&nbsp;готовы работать в&nbsp;связке со&nbsp;специалистом по&nbsp;CRM на&nbsp;вашей стороне.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="s04">
-    <div class="section-head">
-      <div class="section-num-row"><span class="n">04</span><span class="slash">/</span><span class="eyebrow">SMM</span></div>
+      <div class="section-num-row"><span class="n">03</span><span class="slash">/</span><span class="eyebrow">SMM</span></div>
       <h2 class="section-title">Ведение Instagram и&nbsp;Facebook</h2>
     </div>
     <div class="section-body">
       <p>Полное ведение профиля под&nbsp;ключ — кросс-постинг между Instagram и&nbsp;Facebook, аналитика считается по&nbsp;обеим площадкам вместе.</p>
 
       <div class="includes">
-        <div class="includes-label">Что&nbsp;входит</div>
+        <div class="includes-label">Что входит</div>
         <ul>
           <li><strong>Стратегическая работа</strong> — анализ целевой аудитории и&nbsp;конкурентов, построение контент-стратегии и&nbsp;визуальной стратегии</li>
           <li><strong>Еженедельный контент-план</strong> — готовится заранее и&nbsp;присылается на&nbsp;утверждение, с&nbsp;запасом времени на&nbsp;правки до&nbsp;начала публикаций недели</li>
-          <li><strong>Техническое задание на&nbsp;съёмку</strong> — что&nbsp;снять, с&nbsp;какого ракурса, что&nbsp;сказать в&nbsp;кадре: ТЗ&nbsp;пишет студия</li>
-          <li><strong>12 публикаций в&nbsp;месяц</strong> — общее число публикаций в&nbsp;месяц неизменно. Соотношение Reels и&nbsp;каруселей определяет SMM-специалист по&nbsp;контент-стратегии: в&nbsp;один месяц рилсов может выйти девять, в&nbsp;другой семь — за&nbsp;счёт каруселей. Ориентир — 8 Reels и&nbsp;4 карусели, но&nbsp;итог в&nbsp;12 публикаций не&nbsp;меняется</li>
+          <li><strong>12 публикаций в&nbsp;месяц</strong> — карусели и&nbsp;Reels, соотношение выстраивает специалист по&nbsp;ситуации и&nbsp;материалам</li>
           <li><strong>Stories 3 раза в&nbsp;неделю</strong></li>
-          <li><strong>До&nbsp;4 съёмок в&nbsp;месяц, до&nbsp;3 часов каждая</strong> — на&nbsp;мобильные устройства</li>
+          <li><strong>Съёмка</strong> — мобильная или&nbsp;на&nbsp;профессиональную камеру, в&nbsp;зависимости от&nbsp;пакета</li>
           <li><strong>Монтаж</strong> и&nbsp;<strong>дизайн</strong> всех публикаций</li>
           <li><strong>Полное оформление профиля</strong> — упаковка, хайлайты, визуальная целостность</li>
-          <li><strong>Публикация силами студии</strong> — выкладываем по&nbsp;согласованному плану, плюс ежемесячный отчёт по&nbsp;итогам месяца</li>
           <li><strong>Ежемесячная встреча</strong> — подведение итогов месяца: какие показатели достигнуты, что&nbsp;сработало, корректировка на&nbsp;следующий месяц</li>
         </ul>
       </div>
 
-      <div class="tab-switch">
-        <button type="button" class="active" data-tab="smm-base">SMM-ведение</button>
-        <button type="button" data-tab="smm-video">+ Видеооператор</button>
-      </div>
-
-      <div data-tab-panel="smm-base" class="active">
-        <div class="pkg-grid pkg-grid-single">
-          <div class="pkg-card">
-            <h4>SMM-ведение</h4>
-            <div class="pkg-price">€1&nbsp;150<span style="font-size:14px;font-weight:500;color:var(--muted);">/мес</span></div>
-            <p>12 публикаций в&nbsp;месяц, дизайн, монтаж, до&nbsp;4 съёмок (до&nbsp;3 часов каждая) на&nbsp;мобильные устройства.</p>
-          </div>
+      <div class="pkg-grid pkg-grid-3">
+        <div class="pkg-card">
+          <h4>Мобильная съёмка</h4>
+          <div class="pkg-price">€1 400<span style="font-size:14px;font-weight:500;color:var(--muted);">/мес</span></div>
         </div>
-      </div>
-
-      <div data-tab-panel="smm-video">
-        <div class="pkg-grid pkg-grid-single">
-          <div class="pkg-card">
-            <h4>SMM-ведение + видеооператор</h4>
-            <div class="pkg-price">€1&nbsp;550<span style="font-size:14px;font-weight:500;color:var(--muted);">/мес</span></div>
-            <p>Всё из&nbsp;пакета SMM-ведение + (+€400/мес): 3 часа профессионального видеооператора в&nbsp;месяц — гибко, либо на&nbsp;профессиональную съёмку объектов для&nbsp;портфолио и&nbsp;контента, либо, если нечего снимать в&nbsp;конкретном месяце, на&nbsp;съёмку мероприятия, команды и&nbsp;т.&nbsp;д.</p>
-          </div>
+        <div class="pkg-card">
+          <h4>Съёмка на&nbsp;проф. камеру</h4>
+          <div class="pkg-price">€1 700<span style="font-size:14px;font-weight:500;color:var(--muted);">/мес</span></div>
+        </div>
+        <div class="pkg-card">
+          <h4>С таргетом <span style="font-size:11px;font-weight:500;color:var(--muted);">— рекомендуем</span></h4>
+          <div class="pkg-price">€2 350<span style="font-size:14px;font-weight:500;color:var(--muted);">/мес</span></div>
+          <p>Съёмка на&nbsp;проф. камеру + таргет.</p>
         </div>
       </div>
 
       <div class="callout">
         <span class="dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
-        <p>Стратегическая работа на&nbsp;первые 2&nbsp;недели — комплементарная (бесплатная). С&nbsp;момента оплаты проходит 2&nbsp;недели на&nbsp;аналитическую работу, после&nbsp;чего мы&nbsp;встречаемся и&nbsp;презентуем результаты — что&nbsp;проанализировали, какую стратегию разработали. Отсчёт оплаченного месяца начинается с&nbsp;момента выхода первого утверждённого поста. Это распространяется только на&nbsp;самый первый месяц работы и&nbsp;относится к&nbsp;пакетам SMM-ведения — не&nbsp;к&nbsp;пакету «Продакшн» ниже, где нет стратегической работы и&nbsp;публикации.</p>
+        <p>Стратегическая работа на&nbsp;первые 2&nbsp;недели — комплементарная (бесплатная). С&nbsp;момента оплаты проходит 2&nbsp;недели на&nbsp;аналитическую работу, после&nbsp;чего мы&nbsp;встречаемся и&nbsp;презентуем результаты — что&nbsp;проанализировали, какую стратегию разработали. Отсчёт оплаченного месяца начинается с&nbsp;момента выхода первого утверждённого поста. Это распространяется только на&nbsp;самый первый месяц работы.</p>
       </div>
+    </div>
+  </section>
 
-      <div class="includes-label" style="margin-top:40px;">Отдельный пакет — только съёмка, без&nbsp;ведения профиля</div>
-      <p>Если вести профиль и&nbsp;публиковать контент не&nbsp;нужно — только снимаем и&nbsp;монтируем, без&nbsp;управления публикацией. Съёмки реализуются по&nbsp;готовому ТЗ от&nbsp;команды MySpace/Melrose — в&nbsp;отличие от&nbsp;пакета SMM-ведения, где рубрики и&nbsp;контент-план разрабатывает студия.</p>
-      <div class="pkg-grid pkg-grid-single">
+  <section class="section" id="s03">
+    <div class="section-head">
+      <div class="section-num-row"><span class="n">04</span><span class="slash">/</span><span class="eyebrow">Отдельная услуга</span></div>
+      <h2 class="section-title">Видео-продакшн</h2>
+    </div>
+    <div class="section-body">
+      <p>Без ведения профиля и&nbsp;публикации — только материал.</p>
+      <div class="includes">
+        <div class="includes-label">Что входит</div>
+        <ul>
+          <li>Создание сценариев</li>
+          <li>2 съёмки до&nbsp;3 часов каждая</li>
+          <li>Монтаж 12 видео</li>
+          <li>Без публикации</li>
+        </ul>
+      </div>
+      <div class="pkg-grid">
         <div class="pkg-card">
-          <h4>Продакшн</h4>
-          <div class="pkg-price">€850<span style="font-size:14px;font-weight:500;color:var(--muted);">/мес</span></div>
-          <p>4 часа мобильной съёмки в&nbsp;месяц (2 съёмки по&nbsp;2 часа) + до&nbsp;3 часов профессиональной съёмки (камера; дрон — по&nbsp;согласованию). Монтаж — до&nbsp;8 готовых роликов в&nbsp;месяц. Готовые материалы передаются команде клиента.</p>
+          <h4>Мобильная съёмка</h4>
+          <div class="pkg-price">€900</div>
+        </div>
+        <div class="pkg-card">
+          <h4>Съёмка на&nbsp;проф. камеру</h4>
+          <div class="pkg-price">€1 400</div>
         </div>
       </div>
     </div>
   </section>
-  <section class="section" id="s05">
+
+  <section class="section" id="s04">
     <div class="section-head">
-      <div class="section-num-row"><span class="n">05</span><span class="slash">/</span><span class="eyebrow">Кейсы</span></div>
-      <h2 class="section-title">Кейсы студии</h2>
+      <div class="section-num-row"><span class="n">05</span><span class="slash">/</span><span class="eyebrow">Реклама</span></div>
+      <h2 class="section-title">Таргетированная реклама</h2>
     </div>
     <div class="section-body">
-      <p>Ниже — профили, которые мы&nbsp;ведём под&nbsp;ключ, и&nbsp;веб-страницы, которые сделали сами. Это живые аккаунты и&nbsp;живые ссылки: можно открыть и&nbsp;посмотреть, как&nbsp;выглядит та&nbsp;же работа, о&nbsp;которой идёт речь в&nbsp;пакетах выше.</p>
+      <p>Цена указана за&nbsp;таргет на&nbsp;один бизнес/проект — например, на&nbsp;продажу вилл Melrose. Если нужен таргет сразу на&nbsp;несколько проектов или&nbsp;бизнесов, обсуждаем индивидуальные, более выгодные условия — объём работы считаем отдельно под&nbsp;конкретную задачу.</p>
 
-      <div class="case-grid">
-        <div class="case-card">
-          <h4>Klimona Development</h4>
-          <p>Девелопер жилой и&nbsp;коммерческой недвижимости, Лимассол. Ведём Instagram под&nbsp;ключ, организуем съёмки. За&nbsp;два месяца ведения 400&nbsp;→&nbsp;775 подписчиков.</p>
-          <a href="https://www.instagram.com/klimona_life" target="_blank" class="btn secondary no-arrow">Открыть профиль</a>
+      <div class="includes">
+        <div class="includes-label">«Под ключ» — что&nbsp;входит</div>
+        <ul>
+          <li>Неограниченное количество статичных креативов (дизайн)</li>
+          <li>Монтаж разговорных видео по&nbsp;ТЗ таргетолога</li>
+          <li>Настройка и&nbsp;разработка — пиксель, аналитика</li>
+          <li>Размещение на&nbsp;сервере</li>
+        </ul>
+      </div>
+
+      <div class="includes-label" style="margin-top:32px;">Лендинг — когда он&nbsp;нужен</div>
+      <p>По умолчанию работаем без&nbsp;отдельного лендинга — используем Lead-формы Meta или&nbsp;квиз, их&nbsp;настройка уже&nbsp;входит в&nbsp;стоимость таргета и&nbsp;отдельно не&nbsp;оплачивается. Но&nbsp;для сферы недвижимости отдельный лендинг часто работает эффективнее, и&nbsp;мы&nbsp;нередко прибегаем именно к&nbsp;этому формату — в&nbsp;таком случае разработка лендинга оплачивается отдельно.</p>
+
+      <div class="includes">
+        <div class="includes-label">Разработка лендинга — что&nbsp;входит</div>
+        <ul>
+          <li>Дизайн</li>
+          <li>Развёртывание на&nbsp;сервере</li>
+          <li>Подключение аналитики</li>
+          <li>Мониторинг результатов</li>
+        </ul>
+      </div>
+
+      <div class="pkg-grid">
+        <div class="pkg-card">
+          <h4>Таргет под&nbsp;ключ</h4>
+          <div class="pkg-price">€900<span style="font-size:14px;font-weight:500;color:var(--muted);">/мес</span></div>
+          <p>За один бизнес/проект.</p>
         </div>
-        <div class="case-card">
-          <h4>Five Oceans Residence</h4>
-          <p>Жилой комплекс. Ведём профиль под&nbsp;ключ: контент-стратегия, съёмки, монтаж, дизайн и&nbsp;публикация.</p>
-          <a href="https://www.instagram.com/fiveoceansresidence" target="_blank" class="btn secondary no-arrow">Открыть профиль</a>
+        <div class="pkg-card">
+          <h4>Лендинг под&nbsp;ключ</h4>
+          <div class="pkg-price">€250</div>
+          <p>За штуку, оплачивается отдельно.</p>
         </div>
-        <div class="case-card">
-          <h4>Avalon</h4>
-          <p>Недвижимость, Бали. Ведём профиль под&nbsp;ключ: контент-план, съёмки, монтаж, дизайн и&nbsp;публикация.</p>
-          <a href="https://www.instagram.com/avalonbaligroup" target="_blank" class="btn secondary no-arrow">Открыть профиль</a>
-        </div>
-        <div class="case-card">
-          <h4>Elison Hotel Bali</h4>
-          <p>Отель, Бали. Ведём профиль под&nbsp;ключ — тот&nbsp;же состав работы: съёмки, монтаж, дизайн, публикация.</p>
-          <a href="https://www.instagram.com/elisonhotelbali" target="_blank" class="btn secondary no-arrow">Открыть профиль</a>
-        </div>
-        <div class="case-card">
-          <h4>Сайт Klimona</h4>
-          <p>Полный редизайн сайта девелопера — дизайн и&nbsp;разработка на&nbsp;нашей стороне.</p>
-          <a href="https://klimona.life" target="_blank" class="btn secondary no-arrow">Посмотреть сайт</a>
-        </div>
-        <div class="case-card">
-          <h4>Лендинги под&nbsp;объекты Klimona</h4>
-          <p>Три отдельные страницы под&nbsp;три объекта: апартаменты, вилла, пентхаусы. Это и&nbsp;есть эталон объёма лендинга из&nbsp;раздела&nbsp;03.</p>
-          <a href="https://lp.klimona.life/penthouses" target="_blank" class="btn secondary no-arrow">Посмотреть лендинг</a>
+      </div>
+
+      <div class="callout">
+        <span class="dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
+        <p>Лендинг размещается на&nbsp;сервере клиента и&nbsp;полностью принадлежит клиенту — использовать его&nbsp;дальше можно как&nbsp;угодно. Сервер и&nbsp;домен — отдельно от&nbsp;стоимости лендинга. Если у&nbsp;бизнеса уже&nbsp;есть сервер и&nbsp;домен, используем их — нужны только доступы. Если нет, поможем развернуть: сервер ориентировочно около&nbsp;€10/мес (может быть дешевле) — подписка оплачивается напрямую сервису (Hostinger), не&nbsp;нам; домен — тоже отдельно, стоимость зависит от&nbsp;выбранного имени.</p>
+      </div>
+
+      <div class="callout">
+        <span class="dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
+        <p><strong>Что не&nbsp;входит</strong> — интеграция заявок с&nbsp;CRM клиента: руками мы&nbsp;её&nbsp;не&nbsp;настраиваем, но&nbsp;готовы работать в&nbsp;связке со&nbsp;специалистом по&nbsp;CRM клиента для&nbsp;полной интеграции. По&nbsp;умолчанию заявки приходят в&nbsp;Telegram-каналы или&nbsp;Google-таблицы — в&nbsp;зависимости от&nbsp;выбранной стратегии таргета. С&nbsp;инструментов Meta (Lead-формы) — только в&nbsp;Google-таблицы. С&nbsp;квиза — в&nbsp;Telegram-каналы.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="s05">
+    <div class="section-head">
+      <div class="section-num-row"><span class="n">06</span><span class="slash">/</span><span class="eyebrow">SMM</span></div>
+      <h2 class="section-title">Ведение Telegram-канала</h2>
+    </div>
+    <div class="section-body">
+      <p>Ведение канала под&nbsp;ключ — контент-план, копирайтинг, дизайн, публикация, модерация, аналитика.</p>
+      <div class="pkg-grid pkg-grid-single">
+        <div class="pkg-card">
+          <h4>Ведение Telegram-канала</h4>
+          <div class="pkg-price">€1 120<span style="font-size:14px;font-weight:500;color:var(--muted);">/мес</span></div>
         </div>
       </div>
     </div>
@@ -580,37 +621,191 @@ a:not(.btn):hover{ color:var(--muted); }
 
   <section class="section" id="s06">
     <div class="section-head">
-      <div class="section-num-row"><span class="n">06</span><span class="slash">/</span><span class="eyebrow">Инвестиции</span></div>
+      <div class="section-num-row"><span class="n">07</span><span class="slash">/</span><span class="eyebrow">Партнёрские каналы</span></div>
+      <h2 class="section-title">Инфлюенс-маркетинг</h2>
+    </div>
+    <div class="section-body">
+      <p>Один из&nbsp;основных каналов для&nbsp;Melrose — выход на&nbsp;аудиторию, уже&nbsp;интересующуюся недвижимостью и&nbsp;инвестициями на&nbsp;Кипре.</p>
+
+      <div class="includes">
+        <div class="includes-label">Что входит</div>
+        <ul>
+          <li>Разработка стратегии influence-продвижения</li>
+          <li>Поиск и&nbsp;подбор релевантных инфлюенсеров и&nbsp;площадок</li>
+          <li>Анализ аудитории, статистики и&nbsp;стоимости размещений</li>
+          <li>Формирование медиаплана с&nbsp;прогнозируемыми охватами</li>
+          <li>Переговоры и&nbsp;согласование условий сотрудничества</li>
+          <li>Разработка рекламных подач и&nbsp;технических заданий</li>
+          <li>Организация и&nbsp;контроль публикаций</li>
+        </ul>
+      </div>
+
+      <div class="includes">
+        <div class="includes-label">Где размещаемся — костяк, возможны ещё&nbsp;гипотезы</div>
+        <ul>
+          <li><strong>Telegram-каналы о&nbsp;недвижимости и&nbsp;инвестициях</strong> — сообщества о&nbsp;зарубежной недвижимости, инвестициях и&nbsp;покупке объектов на&nbsp;Кипре</li>
+          <li><strong>Бизнес-каналы и&nbsp;предпринимательские сообщества</strong> — интеграции на&nbsp;площадках с&nbsp;аудиторией предпринимателей, инвесторов, владельцев бизнеса</li>
+          <li><strong>Instagram-блогеры на&nbsp;Кипре</strong> — локальные инфлюенсеры, рассказывающие о&nbsp;жизни, недвижимости и&nbsp;переезде на&nbsp;остров</li>
+          <li><strong>Эксперты по&nbsp;недвижимости и&nbsp;релокации</strong> — специалисты, чья аудитория уже&nbsp;интересуется покупкой недвижимости за&nbsp;рубежом</li>
+          <li><strong>YouTube-каналы о&nbsp;зарубежной недвижимости</strong> — обзоры Melrose, интервью с&nbsp;девелопером, интеграции в&nbsp;видео о&nbsp;покупке недвижимости на&nbsp;Кипре</li>
+          <li><strong>Премиальные lifestyle-блогеры</strong> — точечные размещения у&nbsp;авторов с&nbsp;подтверждённой платёжеспособной аудиторией</li>
+        </ul>
+      </div>
+
+      <div class="pkg-grid pkg-grid-single">
+        <div class="pkg-card">
+          <h4>Инфлюенс-маркетинг</h4>
+          <div class="pkg-price">€1 250<span style="font-size:14px;font-weight:500;color:var(--muted);">/мес</span></div>
+        </div>
+      </div>
+
+      <div class="callout">
+        <span class="dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
+        <p>Работа стартует через&nbsp;2 недели после&nbsp;оплаты — это время уходит на&nbsp;аналитику. Обычно эти&nbsp;2&nbsp;недели комплементарны (бесплатны). Исключение — инфлюенс-маркетинг отдельно: здесь подготовка уже&nbsp;является непосредственной работой, поэтому не&nbsp;бесплатна. Если&nbsp;же&nbsp;инфлюенс-маркетинг берётся вместе с&nbsp;ведением Instagram и&nbsp;таргетом, аналитическая работа на&nbsp;эти&nbsp;2&nbsp;недели идёт в&nbsp;подарок.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="s07">
+    <div class="section-head">
+      <div class="section-num-row"><span class="n">08</span><span class="slash">/</span><span class="eyebrow">PR</span></div>
+      <h2 class="section-title">Партнёрский маркетинг</h2>
+    </div>
+    <div class="section-body">
+      <p>По сути — PR в&nbsp;контексте пакета: выстраиваем сеть партнёров, которые приводят Melrose потенциальных покупателей.</p>
+
+      <div class="includes">
+        <div class="includes-label">Основные направления работы</div>
+        <ul>
+          <li>Агентства премиальной недвижимости и&nbsp;частные брокеры — привлечение партнёров, которые предложат объекты Melrose своим клиентам за&nbsp;агентское вознаграждение</li>
+          <li>Релокационные агентства — сотрудничество с&nbsp;компаниями, сопровождающими переезд предпринимателей и&nbsp;состоятельных семей на&nbsp;Кипр</li>
+          <li>Юридические и&nbsp;налоговые компании — партнёрства с&nbsp;консультантами, обслуживающими иностранных инвесторов и&nbsp;покупателей недвижимости</li>
+          <li>Бизнес-клубы и&nbsp;предпринимательские сообщества — закрытые презентации Melrose для&nbsp;участников</li>
+          <li>Премиальные консьерж-сервисы — включение Melrose в&nbsp;персональные рекомендации клиентам</li>
+          <li>Family offices и&nbsp;компании по&nbsp;управлению частным капиталом — презентация проекта потенциально заинтересованным клиентам</li>
+          <li>Партнёрства с&nbsp;премиальными брендами на&nbsp;Кипре — совместные мероприятия и&nbsp;закрытые показы с&nbsp;автосалонами, яхтенными компаниями и&nbsp;другими luxury-сервисами</li>
+          <li>Реферальная программа для&nbsp;текущих собственников недвижимости Vidi Group — механика рекомендаций Melrose знакомым и&nbsp;деловым партнёрам</li>
+        </ul>
+      </div>
+
+      <div class="includes">
+        <div class="includes-label">Что входит в&nbsp;нашу работу</div>
+        <ul>
+          <li>Разработка стратегии партнёрского продвижения Melrose</li>
+          <li>Поиск и&nbsp;формирование базы потенциальных партнёров</li>
+          <li>Разработка индивидуальных предложений о&nbsp;сотрудничестве для&nbsp;разных категорий партнёров</li>
+          <li>Подготовка презентационных и&nbsp;коммуникационных материалов на&nbsp;основе информации девелопера</li>
+          <li>Проведение персональных рассылок</li>
+          <li>Организация встреч между заинтересованными партнёрами и&nbsp;представителями Vidi Group</li>
+          <li>Согласование и&nbsp;запуск совместных маркетинговых активностей</li>
+          <li>Сопровождение партнёрских коммуникаций и&nbsp;контроль договорённостей</li>
+          <li>Аналитика — количество контактов, переговоров, привлечённых партнёров и&nbsp;переданных потенциальных покупателей</li>
+        </ul>
+      </div>
+
+      <div class="callout">
+        <span class="dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
+        <p><strong>Приоритет на&nbsp;первый месяц</strong> — три направления: брокерская партнёрская сеть (быстро подключить агентов с&nbsp;готовыми покупателями премиальной недвижимости); юридические, релокационные и&nbsp;консалтинговые компании (доступ к&nbsp;аудитории, уже&nbsp;рассматривающей переезд или&nbsp;покупку на&nbsp;Кипре); бизнес-клубы и&nbsp;премиальные сообщества (персональные презентации проекта через доверенных партнёров). Ожидаемый результат месяца — сформированная база партнёров, установленные контакты, первые переговоры и&nbsp;запущенные механики передачи потенциальных покупателей в&nbsp;отдел продаж Melrose.</p>
+      </div>
+
+      <div class="pkg-grid pkg-grid-single">
+        <div class="pkg-card">
+          <h4>Партнёрский маркетинг</h4>
+          <div class="pkg-price">от €1 500<span style="font-size:14px;font-weight:500;color:var(--muted);">/мес</span></div>
+          <p>Ниже этой суммы не&nbsp;берёмся — слишком большой объём менеджерской работы.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="s09">
+    <div class="section-head">
+      <div class="section-num-row"><span class="n">09</span><span class="slash">/</span><span class="eyebrow">Идеи</span></div>
+      <h2 class="section-title">Дополнительные инструменты</h2>
+    </div>
+    <div class="section-body">
+      <p>Ещё несколько инструментов, которые можно подключить отдельно — стоимость каждого обсуждается под&nbsp;конкретный формат.</p>
+
+      <p style="margin-top:0;"><strong>VIP-показы недвижимости.</strong> Индивидуальные просмотры с&nbsp;персональным сопровождением: приглашения через брокеров, бизнес-клубы, консьерж-сервисы и&nbsp;другие партнёрские каналы; трансфер при&nbsp;необходимости; фуршет, шампанское, персональное сопровождение; экскурсия по&nbsp;объекту с&nbsp;представителем девелопера; возможность обсудить условия покупки на&nbsp;месте; подарки от&nbsp;премиальных брендов-партнёров.</p>
+
+      <div class="callout">
+        <span class="dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
+        <p>Из показа можно сделать полноценный PR-инструмент: пригласить lifestyle-инфлюенсеров и&nbsp;представителей премиальных медиа, организовать профессиональную фото- и&nbsp;видеосъёмку для&nbsp;соцсетей и&nbsp;PR-публикаций, подключить партнёров — автомобильный бренд, ювелирный дом, винный бренд или&nbsp;другой luxury-сервис. Одно мероприятие закрывает сразу несколько задач: привлечение покупателей, знакомство аудитории с&nbsp;Melrose, качественный контент, охват через партнёров и&nbsp;инфлюенсеров, укрепление имиджа Vidi Group.</p>
+      </div>
+
+      <div class="includes">
+        <ul>
+          <li><strong>Закрытая презентация для&nbsp;брокеров</strong> — онлайн-встреча с&nbsp;обзором проекта, доступных лотов и&nbsp;условий сотрудничества</li>
+          <li><strong>Вебинарная воронка для&nbsp;покупателей</strong> — онлайн-презентация Melrose с&nbsp;ответами на&nbsp;вопросы о&nbsp;покупке недвижимости на&nbsp;Кипре</li>
+          <li><strong>Партнёрства с&nbsp;премиальными консьерж-сервисами</strong> — включение Melrose в&nbsp;персональные рекомендации состоятельным клиентам</li>
+          <li><strong>Партнёрства с&nbsp;relocation-агентствами</strong> — предложение объекта клиентам, рассматривающим переезд на&nbsp;Кипр</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="s09b">
+    <div class="section-head">
+      <div class="section-num-row"><span class="n">10</span><span class="slash">/</span><span class="eyebrow">Всё сразу</span></div>
+      <h2 class="section-title">Комплексный маркетинг</h2>
+    </div>
+    <div class="section-body">
+      <p>Если хочется не&nbsp;собирать пакеты по&nbsp;отдельности, а&nbsp;взять максимум сразу.</p>
+      <div class="includes">
+        <div class="includes-label">Что входит</div>
+        <ul>
+          <li><strong>Полное ведение Instagram</strong> — 12 публикаций в&nbsp;месяц, полный дизайн и&nbsp;копирайтинг</li>
+          <li><strong>Таргетированная реклама</strong></li>
+          <li>Анализ бизнеса, ниши и&nbsp;конкурентов</li>
+          <li>Разработка и&nbsp;реализация маркетинговой стратегии — онлайн и&nbsp;офлайн</li>
+          <li>Коллаборации и&nbsp;партнёрства — подбор брендов для&nbsp;коллабораций, разработка концепта, переговоры, организация промо- и&nbsp;информационной поддержки</li>
+          <li>Работа со&nbsp;СМИ — пресс-релизы, медиакиты, питчи под&nbsp;форматы изданий, сопровождение публикаций</li>
+          <li>Организация мероприятий и&nbsp;спецпроектов — разработка концепции, полная организация, сопровождение до,&nbsp;во&nbsp;время и&nbsp;после события</li>
+          <li>Работа с&nbsp;агрегаторами и&nbsp;площадками по&nbsp;недвижимости</li>
+          <li>Подготовка и&nbsp;запуск офлайн-активаций — промо, печатные материалы</li>
+          <li>Разработка креативов и&nbsp;промо-материалов</li>
+          <li>Отслеживание и&nbsp;анализ результатов</li>
+          <li>Еженедельная онлайн-встреча</li>
+          <li>Ежемесячная отчётность и&nbsp;корректировка стратегии</li>
+        </ul>
+      </div>
+      <div class="pkg-grid pkg-grid-single">
+        <div class="pkg-card">
+          <h4>Комплексный маркетинг</h4>
+          <div class="pkg-price">€5 950<span style="font-size:14px;font-weight:500;color:var(--muted);">/мес</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="s10">
+    <div class="section-head">
+      <div class="section-num-row"><span class="n">11</span><span class="slash">/</span><span class="eyebrow">Инвестиции</span></div>
       <h2 class="section-title">Стоимость</h2>
     </div>
     <div class="section-body">
-      <div class="includes-label">Первый шаг — разовые позиции</div>
       <div class="tbl-wrap">
         <table class="compare-table">
           <thead>
-            <tr><th style="width:58%;">Услуга</th><th>Стоимость</th></tr>
+            <tr><th>Услуга</th><th>Стоимость</th></tr>
           </thead>
           <tbody>
-            <tr><td>Аудит рекламного кабинета и&nbsp;рекламной стратегии</td><td>€400 разово, за&nbsp;один кабинет Meta&nbsp;Ads</td></tr>
-            <tr><td>Лендинг под&nbsp;объект</td><td>от&nbsp;€250 за&nbsp;страницу</td></tr>
+            <tr><td>Ведение Instagram и Facebook — мобильная съёмка</td><td>€1 400/мес</td></tr>
+            <tr><td>Ведение Instagram и Facebook — съёмка на&nbsp;проф. камеру</td><td>€1 700/мес</td></tr>
+            <tr><td>Ведение Instagram и Facebook — с&nbsp;таргетом (рекомендуем)</td><td>€2 350/мес</td></tr>
+            <tr><td>Видео-продакшн — мобильная съёмка</td><td>€900</td></tr>
+            <tr><td>Видео-продакшн — съёмка на&nbsp;проф. камеру</td><td>€1 400</td></tr>
+            <tr><td>Таргетированная реклама — за&nbsp;один проект</td><td>€900/мес</td></tr>
+            <tr><td>Лендинг под&nbsp;ключ</td><td>€250/шт.</td></tr>
+            <tr><td>Ведение Telegram-канала</td><td>€1 120/мес</td></tr>
+            <tr><td>Инфлюенс-маркетинг</td><td>€1 250/мес</td></tr>
+            <tr><td>Партнёрский маркетинг</td><td>от €1 500/мес</td></tr>
+            <tr><td><strong>Пакет «Месяц 1»</strong> (инфлюенс + PR + таргет)</td><td><strong>€3 550/мес</strong></td></tr>
+            <tr><td><strong>Комплексный маркетинг</strong></td><td><strong>€5 950/мес</strong></td></tr>
           </tbody>
         </table>
       </div>
-
-      <div class="includes-label" style="margin-top:36px;">Если продолжаем — месячные услуги</div>
-      <div class="tbl-wrap">
-        <table class="compare-table">
-          <thead>
-            <tr><th style="width:58%;">Услуга</th><th>Стоимость</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>SMM-ведение (Instagram + Facebook)</td><td>€1&nbsp;150/мес</td></tr>
-            <tr><td>SMM-ведение + видеооператор</td><td>€1&nbsp;550/мес</td></tr>
-            <tr><td>Продакшн — без&nbsp;ведения, только съёмка и&nbsp;монтаж</td><td>€850/мес</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="muted">Позиции не&nbsp;складываются в&nbsp;обязательный пакет — можно взять только первый шаг. Два варианта ведения — альтернативы друг другу: SMM-ведение либо SMM-ведение с&nbsp;видеооператором. Продакшн можно взять отдельно, без&nbsp;ведения профиля. Стоимость ведения рекламы считаем после аудита.</p>
+      <p class="muted">Пакеты можно комбинировать под&nbsp;задачу — например, для&nbsp;приоритета «продать виллы Melrose» на&nbsp;первый месяц рекомендуем связку партнёрского и&nbsp;инфлюенс-маркетинга.</p>
     </div>
   </section>
 
@@ -624,7 +819,7 @@ a:not(.btn):hover{ color:var(--muted); }
         <div class="terms-block">
           <h4>Условия оказания услуг</h4>
           <ul>
-            <li>Все услуги оказываются в&nbsp;рабочие часы, <span style="white-space:nowrap;">09:00–20:00</span>.</li>
+            <li>Все услуги оказываются в&nbsp;рабочие часы, 09:00–18:00.</li>
             <li>Рабочие дни — с&nbsp;понедельника по&nbsp;пятницу, кроме государственных праздников Республики Кипр.</li>
           </ul>
         </div>
@@ -644,23 +839,6 @@ a:not(.btn):hover{ color:var(--muted); }
             <li>Наличными при&nbsp;личной встрече.</li>
           </ul>
         </div>
-        <div class="terms-block">
-          <h4>Порядок оплаты</h4>
-          <ul>
-            <li>Все оплаты происходят 100% наперёд.</li>
-            <li>Ежемесячные услуги — 100% за&nbsp;месяц вперёд, далее та&nbsp;же дата каждый месяц.</li>
-            <li>Аудит — 100% вперёд. Бриф по&nbsp;бизнесу и&nbsp;целям уже&nbsp;проведён, поэтому начинаем сразу после&nbsp;оплаты; срок 2–3&nbsp;рабочих дня считается с&nbsp;момента получения доступа к&nbsp;рекламному кабинету.</li>
-            <li>Лендинг — 100% вперёд.</li>
-            <li>После согласования объёма отправляем договор на&nbsp;подпись — данные для&nbsp;него собираем сами.</li>
-          </ul>
-        </div>
-        <div class="terms-block">
-          <h4>Статус предложения</h4>
-          <ul>
-            <li>Документ обновляется по&nbsp;мере согласования объёма.</li>
-            <li>Предложение актуально до&nbsp;25&nbsp;декабря 2026&nbsp;года.</li>
-          </ul>
-        </div>
       </div>
     </div>
   </section>
@@ -674,14 +852,13 @@ a:not(.btn):hover{ color:var(--muted); }
         <div class="footer-word">nìkel digital studio</div>
         <p class="footer-tagline">Human expertise. AI-powered execution. One accountable team.</p>
       </div>
-      <a href="https://wa.me/380933624193" target="_blank" rel="noopener" class="btn on-dark secondary">
+      <a href="https://t.me/nnikollaenko" target="_blank" class="btn on-dark secondary">
         Начать сотрудничество
         <span class="arrow-badge"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></span>
       </a>
     </div>
     <div class="footer-bottom">
       <span>Конфиденциально</span>
-      <span>Предложение актуально до&nbsp;25.12.2026</span>
     </div>
   </div>
 </footer>
